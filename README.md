@@ -2,7 +2,7 @@
 
 **Author:** Sudipto Podder
 
-**As a small part of the project under the Course EEE 206** 
+**Course:** EEE 206 project
 
 An Arduino-based protection system for a 3-phase induction motor. It uses one ACS712 current sensor to detect three abnormal conditions and automatically disconnects the motor's supply through a relay and a contactor:
 
@@ -109,4 +109,12 @@ Values to tune for your own motor:
 - Thresholds must be calibrated for each motor.
 - ACS712 readings are noisy at low current.
 - This is an academic prototype and is not certified like a commercial motor protection relay.
+
+## Repository structure
+
+```
+code/    Arduino sketch
+docs/    Project report and presentation
+images/  Wiring diagram and photos
+```
 
