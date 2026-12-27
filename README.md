@@ -114,7 +114,7 @@ Values to tune for your own motor:
 
 ```
 code/    Arduino sketch
-docs/    Project report and presentation
-images/  Wiring diagram and photos
-```
+docs/    Project presentation
+
+
 
