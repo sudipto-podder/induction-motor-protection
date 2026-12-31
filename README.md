@@ -80,7 +80,7 @@ The ACS712 must be in series with the motor phase wire. It cannot be connected i
 
 ## Code
 
-The sketch is in `anti_idling_overload_stall_final/`.
+The code is uploaded.
 
 Values to tune for your own motor:
 
