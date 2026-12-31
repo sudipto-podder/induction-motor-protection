@@ -80,7 +80,7 @@ The ACS712 must be in series with the motor phase wire. It cannot be connected i
 
 ## Code
 
-The sketch is in `code/anti_idling_overload_stall_final/`.
+The sketch is in `anti_idling_overload_stall_final/`.
 
 Values to tune for your own motor:
 
@@ -109,12 +109,6 @@ Values to tune for your own motor:
 - Thresholds must be calibrated for each motor.
 - ACS712 readings are noisy at low current.
 - This is an academic prototype and is not certified like a commercial motor protection relay.
-
-## Repository structure
-
-```
-code/    Arduino sketch
-docs/    Project presentation
 
 
 
